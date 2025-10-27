@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/tienda1"
+    tools:context=".CategoriaActivity">
+
+  <!-- Fondo semitransparente -->
+  <View
+      android:id="@+id/fondoTransparente"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:background="#B3FFFFFF"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent" />
+
+  <!-- Título -->
+  <TextView
+      android:id="@+id/tvTituloCategoria"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="30dp"
+      android:text="Gestión de Categoría"
+      android:textColor="#FF5722"
+      android:textSize="25sp"
+      android:textStyle="bold"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent" />
+
+  <!-- Campo Nombre de la Categoría -->
+  <EditText
+      android:id="@+id/etNombreCategoria"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="16dp"
+      android:layout_marginHorizontal="40dp"
+      android:background="@drawable/rounded_edittext"
+      android:hint="Nombre de la Categoría"
+      android:inputType="textPersonName"
+      android:padding="12dp"
+      android:textAlignment="center"
+      android:textColor="#000000"
+      android:textColorHint="#777777"
+      android:textSize="18sp"
+      app:layout_constraintTop_toBottomOf="@id/tvTituloCategoria"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent" />
+
+  <!-- Campo Descripción -->
+  <EditText
+      android:id="@+id/etDescripcionCategoria"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="10dp"
+      android:layout_marginHorizontal="40dp"
+      android:background="@drawable/rounded_edittext"
+      android:hint="Descripción"
+      android:inputType="textMultiLine"
+      android:padding="12dp"
+      android:textAlignment="center"
+      android:textColor="#000000"
+      android:textColorHint="#777777"
+      android:textSize="18sp"
+      app:layout_constraintTop_toBottomOf="@id/etNombreCategoria"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent" />
+
+  <!-- Botones de acción -->
+  <LinearLayout
+      android:id="@+id/layoutBotonesCategoria"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="16dp"
+      android:gravity="center"
+      android:orientation="horizontal"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/etDescripcionCategoria">
+
+    <Button
+        android:id="@+id/btnAgregarCategoria"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="4dp"
+        android:backgroundTint="#4CAF50"
+        android:text="Añadir"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnEliminarCategoria"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="4dp"
+        android:backgroundTint="#F44336"
+        android:text="Eliminar"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnEditarCategoria"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="4dp"
+        android:backgroundTint="#2196F3"
+        android:text="Editar"
+        android:textColor="#FFFFFF" />
+  </LinearLayout>
+
+  <!-- Resultados o mensajes -->
+  <ScrollView
+      android:id="@+id/scrollViewCategoria"
+      android:layout_width="348dp"
+      android:layout_height="431dp"
+      android:layout_marginTop="20dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintHorizontal_bias="0.476"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/layoutBotonesCategoria"
+      app:layout_constraintVertical_bias="0.0">
+
+    <TextView
+        android:id="@+id/tvResultadoCategoria"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="Esperando datos de la Categoría..."
+        android:textColor="#555555"
+        android:textSize="14sp" />
+  </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

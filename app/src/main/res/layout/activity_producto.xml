@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/tienda1"
+    tools:context=".ProductoActivity">
+
+    <!-- Capa semitransparente -->
+    <View
+        android:id="@+id/fondoTransparente"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#B3FFFFFF" /> <!-- Blanco con transparencia -->
+
+    <!-- Contenido principal -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/tvTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingBottom="20dp"
+            android:text="Gestión de Productos"
+            android:textColor="#FFA51F"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- Nombre del producto -->
+        <EditText
+            android:id="@+id/etNombreProducto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/edittext_border"
+            android:hint="Nombre del producto"
+            android:inputType="textPersonName"
+            android:padding="12dp"
+            android:textAlignment="center" />
+
+        <!-- Precio -->
+        <EditText
+            android:id="@+id/etPrecio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/edittext_border"
+            android:hint="Precio"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:textAlignment="center" />
+
+        <!-- Stock -->
+        <EditText
+            android:id="@+id/etStock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/edittext_border"
+            android:hint="Stock"
+            android:inputType="number"
+            android:padding="12dp"
+            android:textAlignment="center" />
+
+        <!-- Categoría -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="Categoría:"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerCategoria"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/spinner_border"
+            android:padding="8dp" />
+
+        <!-- Botones -->
+
+        <!-- Sección desplazable solo para mostrar resultados -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnRegistrarProducto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="4dp"
+                android:backgroundTint="#4CAF50"
+                android:text="Añadir"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnEliminarProducto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="4dp"
+                android:backgroundTint="#F44336"
+                android:text="Eliminar"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnEditarProducto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="4dp"
+                android:backgroundTint="#2196F3"
+                android:text="Editar"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+
+        <ScrollView
+            android:layout_width="381dp"
+            android:layout_height="319dp"
+            android:layout_marginTop="20dp"
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/tvResultadoProducto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Resultados de productos..."
+                android:textColor="#555555"
+                android:textSize="14sp" />
+        </ScrollView>
+
+    </LinearLayout>
+
+</FrameLayout>
